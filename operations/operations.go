@@ -1,4 +1,4 @@
-package math
+package operations
 
 func Add(x int, y int) int {
 	return x + y
