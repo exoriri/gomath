@@ -1,3 +1,3 @@
-module github.com/exoriri/go-math
+module operations
 
 go 1.25.0
