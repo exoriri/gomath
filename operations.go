@@ -1,4 +1,4 @@
-package operations
+package gomath
 
 func Add(x int, y int) int {
 	return x + y
