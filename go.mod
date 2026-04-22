@@ -1,3 +1,3 @@
-module math
+module go-math
 
 go 1.25.0
